@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-11-28",
+    area: "Pediatría",
+    area_en: "Paediatrics",
+    titulo: "Ejercicio guiado por una app mejora la motricidad de niños con TDAH casi como con monitor",
+    titulo_en: "App-guided exercise improves motor skills in children with ADHD about as much as a coach",
+    resumen: "En un ensayo con 145 niños de 6 a 10 años con TDAH, un programa de 12 semanas que combinaba ejercicio físico y juegos cognitivos mejoró la coordinación, el equilibrio y el manejo de la pelota, tanto si se hacía con una aplicación móvil como con un entrenador en persona. Los niños del grupo control apenas cambiaron, y entre la app y el entrenador no hubo diferencias claras. Es un análisis secundario a corto plazo y comparado con una intervención mínima, así que hacen falta estudios más largos.",
+    resumen_en: "In a trial with 145 children aged 6 to 10 with ADHD, a 12-week programme combining physical exercise and cognitive games improved coordination, balance and ball skills, whether it was delivered through a phone app or by an in-person coach. Children in the control group barely changed, and there was no clear difference between the app and the coach. This is a short-term secondary analysis compared with a minimal intervention, so longer studies are needed.",
+    fuente: "Scandinavian Journal of Medicine & Science in Sports (Zhu, Ren et al., Beijing Normal University y otros centros de China, ensayo aleatorizado de tres brazos, noviembre 2026)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/42949431/",
+    pregunta: "¿Qué ocurrió al comparar el programa con app y el programa con entrenador en persona?",
+    pregunta_en: "What happened when the app programme was compared with the in-person coach programme?",
+    opciones: ["La app fue claramente peor","Solo mejoró el grupo control","No hubo diferencias claras entre ambos","El entrenador duplicó los resultados"],
+    opciones_en: ["The app was clearly worse","Only the control group improved","There was no clear difference between them","The coach doubled the results"],
+    correcta: 2,
+    explicacion: "Los dos grupos con ejercicio mejoraron más que el control y no se diferenciaron entre sí. Es un resultado a corto plazo (12 semanas) frente a una intervención mínima, por lo que conviene confirmarlo.",
+    explicacion_en: "Both exercise groups improved more than the control group and did not differ from each other. This is a short-term result (12 weeks) against a minimal intervention, so it should be confirmed."
+  },
+  {
     fecha: "2026-11-27",
     area: "Ejercicio y prevención",
     area_en: "Exercise and prevention",
