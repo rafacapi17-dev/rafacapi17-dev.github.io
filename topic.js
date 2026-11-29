@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-11-29",
+    area: "Salud de la mujer",
+    area_en: "Women's health",
+    titulo: "Entrenar el suelo pélvico tras el parto funciona, y aún más con biofeedback en pantalla",
+    titulo_en: "Pelvic floor training after childbirth works, and even better with on-screen biofeedback",
+    resumen: "En un ensayo con 120 madres primerizas (tras parto vaginal o cesárea), seis semanas de ejercicios de suelo pélvico con el método BeBo mejoraron la fuerza y la resistencia de esa musculatura y redujeron los escapes de orina frente a no entrenar. Los mejores resultados se vieron cuando los ejercicios se acompañaban de biofeedback, una señal en pantalla que muestra si el músculo se contrae bien. Es un estudio de un solo centro, con seguimiento corto y varias abandonos, así que falta ver si el efecto se mantiene a largo plazo.",
+    resumen_en: "In a trial with 120 first-time mothers (after vaginal birth or caesarean section), six weeks of pelvic floor exercises using the BeBo method improved the strength and endurance of those muscles and reduced urine leakage compared with no training. The best results were seen when exercises were combined with biofeedback, an on-screen signal showing whether the muscle is contracting properly. It is a single-centre study with short follow-up and several dropouts, so it remains to be seen whether the effect lasts.",
+    fuente: "Journal of Clinical Medicine (Handzlik-Waszkiewicz, Sulowska-Daszyk, Suder, University of Physical Culture in Cracow, ensayo aleatorizado, octubre 2026)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13705294/",
+    pregunta: "¿Qué combinación dio los mejores resultados en el suelo pélvico de las madres?",
+    pregunta_en: "Which combination gave the best pelvic floor results in the mothers?",
+    opciones: ["No hacer ningún ejercicio","Solo reposo durante seis semanas","Solo una faja posparto","Ejercicios BeBo con biofeedback"],
+    opciones_en: ["Doing no exercise at all","Rest only for six weeks","A postpartum girdle only","BeBo exercises with biofeedback"],
+    correcta: 3,
+    explicacion: "Entrenar mejoró la fuerza y redujo los escapes de orina, y añadir biofeedback dio el mayor beneficio. Es un ensayo pequeño, de un solo centro y con seguimiento de solo seis semanas.",
+    explicacion_en: "Training improved strength and reduced urine leakage, and adding biofeedback gave the greatest benefit. It is a small, single-centre trial with only six weeks of follow-up."
+  },
+  {
     fecha: "2026-11-28",
     area: "Pediatría",
     area_en: "Paediatrics",
