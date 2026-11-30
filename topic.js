@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-11-30",
+    area: "Geriatría y caídas",
+    area_en: "Geriatrics and falls",
+    titulo: "Pesas hasta el cansancio: los mayores frágiles ganan fuerza aunque levanten poco peso",
+    titulo_en: "Lifting to fatigue: frail older adults gain strength even with light weights",
+    resumen: "En un ensayo aleatorizado en Ámsterdam con mayores frágiles (edad media de 74 años), 12 semanas de entrenamiento de fuerza dos veces por semana, repitiendo cada ejercicio hasta no poder más, aumentaron la fuerza de piernas unos 25 kg en la prensa y mejoraron levantarse de la silla. Lo llamativo es que no hubo una intensidad mejor que otra: cargas ligeras, medias o altas funcionaron de forma parecida si se llegaba al cansancio. El estudio duró solo tres meses y no tuvo un grupo sin entrenar para comparar.",
+    resumen_en: "In a randomised trial in Amsterdam with frail older adults (average age 74), 12 weeks of strength training twice a week, repeating each exercise until they could do no more, increased leg strength by about 25 kg on the leg press and improved getting up from a chair. Strikingly, no intensity was better than another: light, medium or heavy loads worked similarly as long as people reached fatigue. The study lasted only three months and had no non-training group for comparison.",
+    fuente: "Journal of Cachexia, Sarcopenia and Muscle (Benali, Weijs et al., Amsterdam University of Applied Sciences / Amsterdam UMC, ensayo aleatorizado TEAMS, noviembre 2026)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13810346/",
+    pregunta: "¿Qué hizo falta para que los mayores ganaran fuerza, según el estudio?",
+    pregunta_en: "What was needed for older adults to gain strength, according to the study?",
+    opciones: ["Levantar siempre cargas muy pesadas","Repetir cada ejercicio hasta el cansancio, con cualquier carga","Tomar suplementos de proteína a diario","Entrenar todos los días de la semana"],
+    opciones_en: ["Always lifting very heavy loads","Repeating each exercise to fatigue, with any load","Taking protein supplements every day","Training every day of the week"],
+    correcta: 1,
+    explicacion: "Con cargas ligeras, medias o altas la mejora fue parecida siempre que se llegara al cansancio; añadir proteína no cambió ese patrón. Es un ensayo de solo 12 semanas y sin grupo que no entrenara.",
+    explicacion_en: "With light, medium or heavy loads the improvement was similar as long as people reached fatigue; adding protein did not change this pattern. It is a 12-week trial with no non-training group."
+  },
+  {
     fecha: "2026-11-29",
     area: "Salud de la mujer",
     area_en: "Women's health",
