@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-01",
+    area: "Oncología",
+    area_en: "Oncology",
+    titulo: "Moverse antes del tratamiento del cáncer colorrectal da la mayor mejora de forma física",
+    titulo_en: "Exercising before colorectal cancer treatment brings the biggest fitness gains",
+    resumen: "Una revisión de 26 ensayos con 1.731 personas con cáncer colorrectal concluye que el ejercicio mejora la capacidad aeróbica y la fuerza muscular, sobre todo cuando se hace antes de la cirugía o del tratamiento (la llamada prehabilitación). Los mejores resultados se asociaron a sesiones frecuentes (5 a 7 por semana) y supervisadas, mientras que durante la quimioterapia el beneficio fue menor y no significativo. Son comparaciones entre estudios distintos, no una dosis demostrada, y la calidad de la evidencia va de moderada a muy baja.",
+    resumen_en: "A review of 26 trials including 1,731 people with colorectal cancer concludes that exercise improves aerobic capacity and muscle strength, especially when done before surgery or treatment (so-called prehabilitation). The best results were linked to frequent sessions (5 to 7 per week) with supervision, while during chemotherapy the benefit was smaller and not significant. These are comparisons across different studies, not a proven dose, and the quality of the evidence ranges from moderate to very low.",
+    fuente: "European Journal of Sport Science (Wang, Choi et al., Sungshin Women's University, revisión sistemática y metaanálisis de 26 ensayos, noviembre 2026)",
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13725542/",
+    pregunta: "Según la revisión, ¿en qué momento el ejercicio mejoró más la forma física en el cáncer colorrectal?",
+    pregunta_en: "According to the review, when did exercise improve fitness the most in colorectal cancer?",
+    opciones: ["Durante la quimioterapia","Solo años después de terminar el tratamiento","Antes del tratamiento, como preparación","No hubo diferencias entre momentos"],
+    opciones_en: ["During chemotherapy","Only years after finishing treatment","Before treatment, as preparation","There were no differences between stages"],
+    correcta: 2,
+    explicacion: "El efecto fue mayor en la prehabilitación, seguido de la etapa de superviviente; durante la quimioterapia no fue significativo. Son datos combinados de estudios distintos y la evidencia es de calidad moderada a muy baja.",
+    explicacion_en: "The effect was largest in prehabilitation, followed by the survivorship stage; during chemotherapy it was not significant. These are pooled data from different studies and the evidence is of moderate to very low quality."
+  },
+  {
     fecha: "2026-11-30",
     area: "Geriatría y caídas",
     area_en: "Geriatrics and falls",
