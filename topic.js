@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-02",
+    area: "Deporte y lesiones",
+    area_en: "Sports and injuries",
+    titulo: "Pinchar el tendón de Aquiles no funciona mejor que un placebo a largo plazo",
+    titulo_en: "Achilles tendon injections work no better than a placebo in the long run",
+    resumen:
+      "Un ensayo australiano publicado en The BMJ repartió al azar a 192 adultos con dolor crónico en el tendón de Aquiles en tres grupos: inyección simulada, inyección de gran volumen sin corticoide o con corticoide; todos siguieron además el mismo programa de ejercicio. " +
+      "Al cabo de un año no hubo diferencias claras de dolor ni de función entre los tres grupos. El corticoide dio una pequeña mejora a las 6 semanas, pero a los 6 meses iba peor que la inyección sin corticoide. " +
+      "Es un solo ensayo, con participantes captados sobre todo por redes sociales y sin poder cegar a quien inyectaba.",
+    resumen_en:
+      "An Australian trial published in The BMJ randomly split 192 adults with long-standing Achilles tendon pain into three groups: a sham injection, a high-volume injection without corticosteroid, or one with corticosteroid; everyone also followed the same exercise programme. " +
+      "After one year there were no clear differences in pain or function between the three groups. The corticosteroid gave a small improvement at 6 weeks, but at 6 months it did worse than the injection without corticosteroid. " +
+      "It is a single trial, with participants recruited mostly through social media and without blinding the person giving the injections.",
+    fuente: "The BMJ (ensayo aleatorizado de 192 personas, Melbourne, octubre 2026)",
+    url: "https://bmjgroup.com/achilles-injections-show-no-meaningful-benefit-over-sham-treatment/",
+    pregunta: "Según el ensayo, ¿qué pasó al cabo de un año con las inyecciones en el tendón de Aquiles?",
+    pregunta_en: "According to the trial, what happened after one year with the Achilles tendon injections?",
+    opciones: ["Curaron a casi todos los pacientes", "No fueron claramente mejores que una inyección simulada", "Solo funcionaron sin hacer ejercicio", "Causaron roturas del tendón"],
+    opciones_en: ["They cured almost every patient", "They were not clearly better than a sham injection", "They only worked without exercise", "They caused tendon ruptures"],
+    correcta: 1,
+    explicacion: "A los 12 meses no hubo diferencias claras frente a la inyección simulada; el corticoide solo ayudó un poco a corto plazo. Todos hicieron ejercicio, que sigue siendo la base del tratamiento. Es un único ensayo de tamaño moderado.",
+    explicacion_en: "At 12 months there were no clear differences versus the sham injection; the corticosteroid only helped a little in the short term. Everyone did exercise, which remains the basis of treatment. It is a single, moderately sized trial."
+  },
+  {
     fecha: "2026-12-01",
     area: "Oncología",
     area_en: "Oncology",
