@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-03",
+    area: "Salud digital",
+    area_en: "Digital health",
+    titulo: "Grabarte con el móvil levantándote de la silla mide tu fuerza casi como en el laboratorio",
+    titulo_en: "Filming yourself standing up from a chair with your phone measures strength almost like a lab",
+    resumen:
+      "Un estudio británico publicado en JMIR Aging comparó en 29 mayores de 60 años la prueba de levantarse y sentarse 5 veces de una silla hecha en el laboratorio con la misma prueba grabada en casa con su propio móvil y cronometrada después por un investigador. " +
+      "Los tiempos fueron muy parecidos (en casa, de media, 0,3 segundos más rápidos) y ambos se relacionaron de forma moderada con la fuerza de los muslos medida con una máquina. " +
+      "Es una muestra pequeña y aún falta comprobar si el resultado se repite de un día a otro y si detecta los cambios, así que de momento sirve más para grupos que para valorar a una persona concreta.",
+    resumen_en:
+      "A British study published in JMIR Aging compared, in 29 adults over 60, the test of standing up and sitting down 5 times from a chair done in the lab with the same test filmed at home on their own phone and timed later by a researcher. " +
+      "The times were very similar (at home, on average, 0.3 seconds faster) and both were moderately related to thigh strength measured with a machine. " +
+      "It is a small sample, and it still needs to be checked whether the result repeats from one day to the next and picks up changes, so for now it is more useful for groups than for assessing an individual person.",
+    fuente: "JMIR Aging (estudio de validez con 29 mayores, Reino Unido, noviembre 2026)",
+    url: "https://aging.jmir.org/2026/1/e108345",
+    pregunta: "¿Qué encontró el estudio al comparar la prueba de la silla grabada en casa con el móvil y la hecha en el laboratorio?",
+    pregunta_en: "What did the study find when comparing the chair test filmed at home on a phone with the one done in the lab?",
+    opciones: ["Los tiempos fueron muy parecidos", "En casa todos tardaron el doble", "El móvil no pudo grabar la prueba", "Solo funcionó en menores de 40 años"],
+    opciones_en: ["The times were very similar", "At home everyone took twice as long", "The phone could not record the test", "It only worked in people under 40"],
+    correcta: 0,
+    explicacion: "La versión grabada en casa dio tiempos muy cercanos a los del laboratorio (solo 0,3 segundos más rápida de media). Aun así, fueron 29 personas y falta comprobar su fiabilidad en días distintos.",
+    explicacion_en: "The home-filmed version gave times very close to the lab ones (only 0.3 seconds faster on average). Even so, it involved 29 people and its reliability on different days still needs to be checked."
+  },
+  {
     fecha: "2026-12-02",
     area: "Deporte y lesiones",
     area_en: "Sports and injuries",
