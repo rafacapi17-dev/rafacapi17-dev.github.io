@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-04",
+    area: "Rehabilitación cardiaca",
+    area_en: "Cardiac rehabilitation",
+    titulo: "Un año de ejercicio guiado casi reduce a la mitad el tiempo en fibrilación auricular",
+    titulo_en: "A year of guided exercise nearly halves the time spent in atrial fibrillation",
+    resumen:
+      "Un ensayo noruego publicado en The BMJ repartió al azar a 295 personas con fibrilación auricular (una arritmia frecuente) y poco activas: la mitad hizo un año de ejercicio adaptado, con 8 sesiones intensas supervisadas al principio y después seguimiento a distancia con reloj inteligente y app; la otra mitad siguió su atención habitual. " +
+      "Un pequeño monitor implantado registró el ritmo del corazón todo el año: el grupo de ejercicio pasó el 3,9 % del tiempo en arritmia frente al 7,1 % del otro grupo, un 45 % menos, y tuvo menos ingresos por la arritmia. " +
+      "La calidad de vida mejoró en ambos grupos sin diferencias, los participantes sabían a qué grupo pertenecían y el estudio se hizo en tres hospitales noruegos.",
+    resumen_en:
+      "A Norwegian trial published in The BMJ randomly split 295 people with atrial fibrillation (a common heart rhythm disorder) who were not very active: half did a year of tailored exercise, with 8 supervised high-intensity sessions at the start and then remote follow-up with a smartwatch and app; the other half continued usual care. " +
+      "A small implanted monitor recorded the heart rhythm all year: the exercise group spent 3.9% of the time in arrhythmia versus 7.1% in the other group, 45% less, and had fewer admissions for the arrhythmia. " +
+      "Quality of life improved in both groups with no difference, participants knew which group they were in, and the study was run in three Norwegian hospitals.",
+    fuente: "The BMJ (ensayo aleatorizado NEXAF, Nes et al., NTNU, Noruega, diciembre 2026)",
+    url: "https://www.news-medical.net/news/20261202/Structured-exercise-reduces-atrial-fibrillation-burden-by-4525-in-trial.aspx",
+    pregunta: "En el ensayo NEXAF, ¿qué ocurrió con el tiempo en arritmia en el grupo que hizo un año de ejercicio guiado?",
+    pregunta_en: "In the NEXAF trial, what happened to time in arrhythmia in the group that did a year of guided exercise?",
+    opciones: ["Desapareció por completo", "Aumentó ligeramente", "Bajó alrededor de un 45 %", "No cambió respecto al otro grupo"],
+    opciones_en: ["It disappeared completely", "It increased slightly", "It fell by about 45%", "It did not change compared with the other group"],
+    correcta: 2,
+    explicacion: "El grupo de ejercicio pasó un 3,9 % del tiempo en fibrilación auricular frente al 7,1 % del grupo control, un 45 % menos. La calidad de vida, en cambio, mejoró igual en ambos grupos y el estudio no fue ciego.",
+    explicacion_en: "The exercise group spent 3.9% of the time in atrial fibrillation versus 7.1% in the control group, 45% less. Quality of life, however, improved equally in both groups and the study was not blinded."
+  },
+  {
     fecha: "2026-12-03",
     area: "Salud digital",
     area_en: "Digital health",
