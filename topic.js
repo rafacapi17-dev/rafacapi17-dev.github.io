@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-05",
+    area: "Salud mental",
+    area_en: "Mental health",
+    titulo: "Hacer pesas alivia los síntomas de depresión, sobre todo en quienes ya tienen un trastorno mental",
+    titulo_en: "Lifting weights eases depressive symptoms, especially in people with a mental illness",
+    resumen:
+      "Un equipo de la Universidad de Limerick (Irlanda) reunió 80 ensayos aleatorizados con más de 6.000 personas y los publicó en JAMA Network Open: el entrenamiento de fuerza redujo los síntomas de depresión de forma moderada frente a no hacer nada y de forma pequeña, pero real, frente a otras actividades como el ejercicio aeróbico, la relajación o la educación sanitaria. " +
+      "El beneficio fue mayor en personas con un problema de salud mental que en personas sin él. " +
+      "Es un análisis de muchos estudios distintos entre sí, solo unos pocos incluían a personas diagnosticadas de depresión y casi todos duraban 12 semanas o menos, así que no demuestra que las pesas sustituyan a la medicación o a la psicoterapia.",
+    resumen_en:
+      "A University of Limerick (Ireland) team pooled 80 randomised trials with more than 6,000 people and published the results in JAMA Network Open: strength training reduced depressive symptoms moderately compared with doing nothing, and by a small but real amount compared with other activities such as aerobic exercise, relaxation or health education. " +
+      "The benefit was larger in people with a mental health condition than in people without one. " +
+      "It is an analysis of many quite different studies, only a few included people diagnosed with depression and almost all lasted 12 weeks or less, so it does not show that weights can replace medication or psychotherapy.",
+    fuente: "JAMA Network Open (metaanálisis, O'Sullivan, Herring et al., Universidad de Limerick, noviembre 2026)",
+    url: "https://doi.org/10.1001/jamanetworkopen.2026.44254",
+    pregunta: "Según este metaanálisis, ¿en quiénes alivió más la depresión el entrenamiento de fuerza al compararlo con otras actividades?",
+    pregunta_en: "According to this meta-analysis, in whom did strength training ease depression the most when compared with other activities?",
+    opciones: ["En deportistas profesionales", "En personas sin ningún problema de salud", "En menores de 18 años", "En personas con un problema de salud mental"],
+    opciones_en: ["In professional athletes", "In people with no health problems", "In people under 18", "In people with a mental health condition"],
+    correcta: 3,
+    explicacion: "Frente a otras actividades, el efecto fue mayor en personas con un trastorno mental que en personas sin él. Aun así, pocos ensayos incluían depresión diagnosticada y casi ninguno duraba más de 12 semanas.",
+    explicacion_en: "Compared with other activities, the effect was larger in people with a mental illness than in those without. Even so, few trials included diagnosed depression and almost none lasted longer than 12 weeks."
+  },
+  {
     fecha: "2026-12-04",
     area: "Rehabilitación cardiaca",
     area_en: "Cardiac rehabilitation",
