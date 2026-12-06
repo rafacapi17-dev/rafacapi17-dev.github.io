@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-06",
+    area: "Neurorrehabilitación",
+    area_en: "Neurorehabilitation",
+    titulo: "Hacer fuerza sobre superficies inestables mejora algo la mente de mayores con fallos de memoria",
+    titulo_en: "Strength training on wobbly surfaces gives a small mental boost to older adults with memory problems",
+    resumen:
+      "Un ensayo aleatorizado de Brasil, con apoyo de universidades de Canadá y Portugal, siguió a 162 personas de 65 años o más con probable deterioro cognitivo leve: la mitad hizo ejercicios de fuerza sobre cojines de equilibrio y semiesferas inestables dos veces por semana durante 24 semanas, y la otra mitad, estiramientos y relajación suaves. " +
+      "A los seis meses, el grupo de fuerza en superficies inestables mejoró en dos pruebas de atención y lenguaje (repetir series de números y decir palabras que empiezan por una letra), pero no en el resto de pruebas de memoria y funciones mentales. " +
+      "Las mejoras fueron pequeñas y aún no se sabe si se notan en el día a día, así que es una pista prometedora, no una forma demostrada de prevenir la demencia.",
+    resumen_en:
+      "A randomised trial from Brazil, with support from universities in Canada and Portugal, followed 162 people aged 65 or over with probable mild cognitive impairment: half did strength exercises on balance pads and unstable half-domes twice a week for 24 weeks, and the other half did gentle stretching and relaxation. " +
+      "After six months, the unstable-surface strength group improved on two attention and language tests (repeating number sequences and naming words that start with a given letter), but not on the rest of the memory and thinking tests. " +
+      "The gains were small and it is not yet known whether they make a difference in daily life, so this is a promising lead, not a proven way to prevent dementia.",
+    fuente: "The Journal of Nutrition, Health & Aging (ensayo aleatorizado con evaluador ciego, da Silva, de Souza et al., UNIVASF, Brasil, noviembre 2026)",
+    url: "https://doi.org/10.1016/j.jnha.2026.101030",
+    pregunta: "En este ensayo, ¿qué hizo el grupo que mejoró en algunas pruebas de atención y lenguaje?",
+    pregunta_en: "In this trial, what did the group that improved on some attention and language tests do?",
+    opciones: ["Ejercicios de fuerza sobre superficies inestables", "Estiramientos y relajación suaves", "Caminar a paso rápido cada día", "Natación en piscina climatizada"],
+    opciones_en: ["Strength exercises on unstable surfaces", "Gentle stretching and relaxation", "Brisk walking every day", "Swimming in a heated pool"],
+    correcta: 0,
+    explicacion: "El grupo que hizo fuerza sobre cojines y semiesferas inestables mejoró en dos pruebas frente al grupo de estiramientos y relajación. Las diferencias fueron pequeñas y solo aparecieron en dos de las pruebas.",
+    explicacion_en: "The group that did strength work on unstable pads and half-domes improved on two tests compared with the stretching and relaxation group. The differences were small and appeared in only two of the tests."
+  },
+  {
     fecha: "2026-12-05",
     area: "Salud mental",
     area_en: "Mental health",
