@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-07",
+    area: "Enfermería y cuidados",
+    area_en: "Nursing and care",
+    titulo: "Un plan de cuidados de enfermería reduce a menos de la mitad las úlceras por presión en la UCI",
+    titulo_en: "A nurse-led care bundle cuts ICU pressure sores by more than half",
+    resumen:
+      "En un ensayo aleatorizado con 90 pacientes de una UCI de Estambul, las enfermeras aplicaron un paquete de cuidados: valorar el riesgo en cada turno, revisar la piel, cambiar de postura cada 2 horas, mantener la piel limpia y seca y poner apósitos protectores de espuma. " +
+      "Sufrieron una úlcera por presión el 17,8 % de los pacientes con este plan frente al 46,7 % con los cuidados habituales: de cada 4 pacientes atendidos así, se evita aproximadamente una úlcera. " +
+      "El plan costó más por paciente, pero los autores calculan que compensa por cada úlcera evitada. Es un estudio de un solo hospital y con pocos pacientes, así que hacen falta ensayos más grandes.",
+    resumen_en:
+      "In a randomised trial with 90 patients in an intensive care unit in Istanbul, nurses applied a care bundle: assessing risk every shift, checking the skin, turning patients every 2 hours, keeping skin clean and dry and using protective foam dressings. " +
+      "Pressure sores developed in 17.8% of patients on this plan versus 46.7% with usual care: for roughly every 4 patients cared for this way, one sore is prevented. " +
+      "The plan cost more per patient, but the authors estimate it is worth it for each sore avoided. It is a single-hospital study with few patients, so larger trials are needed.",
+    fuente: "Nursing Open (ensayo aleatorizado con evaluación económica, Demir-Uctepe y Karadag, Universidad Koç, Turquía, noviembre 2026)",
+    url: "https://doi.org/10.1002/nop2.70771",
+    pregunta: "Con el plan de cuidados de enfermería, ¿qué porcentaje de pacientes de la UCI acabó con una úlcera por presión?",
+    pregunta_en: "With the nurse-led care bundle, what percentage of ICU patients ended up with a pressure sore?",
+    opciones: ["Ninguno", "Casi la mitad", "Alrededor del 18 %", "Más del 70 %"],
+    opciones_en: ["None", "Almost half", "About 18%", "More than 70%"],
+    correcta: 2,
+    explicacion: "Con el plan, el 17,8 % tuvo una úlcera frente al 46,7 % (casi la mitad) con los cuidados habituales. Es un solo hospital y 90 pacientes, así que el resultado debe confirmarse en estudios más grandes.",
+    explicacion_en: "With the bundle, 17.8% developed a sore versus 46.7% (almost half) with usual care. It was a single hospital with 90 patients, so the result needs confirming in larger studies."
+  },
+  {
     fecha: "2026-12-06",
     area: "Neurorrehabilitación",
     area_en: "Neurorehabilitation",
