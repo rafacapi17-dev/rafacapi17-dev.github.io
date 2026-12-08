@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-08",
+    area: "Geriatría y caídas",
+    area_en: "Geriatrics and falls",
+    titulo: "Ejercicio con juegos en la residencia: los mayores ganan equilibrio y agilidad en 14 semanas",
+    titulo_en: "Game-based exercise in care homes: residents gain balance and mobility in 14 weeks",
+    resumen:
+      "En cuatro residencias de Valencia, 80 personas de 75 años o más se repartieron al azar entre un programa de ejercicio en grupo con juegos (FEXO: fuerza, equilibrio y marcha en clave lúdica) durante 14 semanas o una lista de espera. " +
+      "Quienes hicieron el programa mejoraron su 'capacidad intrínseca' (movilidad, ánimo, sentidos) y fueron más rápidos y estables al levantarse, caminar y mantener el equilibrio, mientras que el grupo en espera empeoró. " +
+      "Acudieron de media al 86 % de las sesiones y no hubo efectos adversos graves por el ejercicio. Es un estudio pequeño y corto, así que falta comprobar si el beneficio se mantiene y si reduce las caídas.",
+    resumen_en:
+      "In four care homes in Valencia (Spain), 80 people aged 75 or over were randomly assigned to a 14-week group exercise programme with games (FEXO: strength, balance and walking in a playful format) or to a waiting list. " +
+      "Those in the programme improved their 'intrinsic capacity' (mobility, mood, senses) and became faster and steadier when standing up, walking and balancing, while the waiting-list group got worse. " +
+      "On average they attended 86% of sessions and there were no serious adverse events from the exercise. It is a small, short study, so it is not yet known whether the benefit lasts or whether it reduces falls.",
+    fuente: "Age and Ageing (ensayo aleatorizado multicéntrico FEXO, Picher-Martínez, Benavent-Caballer et al., Universidad CEU Cardenal Herrera, Valencia, noviembre 2026)",
+    url: "https://doi.org/10.1093/ageing/afag347",
+    pregunta: "¿Qué ocurrió con los residentes que se quedaron en lista de espera, sin hacer el programa de ejercicio con juegos?",
+    pregunta_en: "What happened to the residents who stayed on the waiting list, without doing the game-based exercise programme?",
+    opciones: ["Mejoraron igual que los del programa", "Empeoraron en esas 14 semanas", "Tuvieron más efectos adversos graves", "Abandonaron la residencia"],
+    opciones_en: ["They improved as much as the programme group", "They got worse over those 14 weeks", "They had more serious adverse events", "They left the care home"],
+    correcta: 1,
+    explicacion: "El grupo en lista de espera empeoró en capacidad y función física, mientras que el del programa mejoró. Son solo 80 personas y 14 semanas, así que hacen falta estudios más largos.",
+    explicacion_en: "The waiting-list group declined in capacity and physical function, while the programme group improved. It involved only 80 people over 14 weeks, so longer studies are needed."
+  },
+  {
     fecha: "2026-12-07",
     area: "Enfermería y cuidados",
     area_en: "Nursing and care",
