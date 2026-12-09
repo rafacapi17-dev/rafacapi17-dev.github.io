@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-09",
+    area: "Ejercicio y prevención",
+    area_en: "Exercise and prevention",
+    titulo: "Hacer deporte de adolescente se asocia a un corazón algo más sano 20 años después",
+    titulo_en: "Playing sports as a teenager is linked to slightly better heart health 20 years later",
+    resumen:
+      "Un estudio siguió durante más de dos décadas a 2.470 personas de una gran muestra representativa de Estados Unidos: quienes hacían deporte entre los 12 y los 19 años tenían, entre los 33 y los 43, una puntuación de salud cardiovascular algo mejor (69 frente a 66 sobre 100), con mejores hábitos y mejores valores de tensión, colesterol o peso. " +
+      "La ventaja se mantuvo al tener en cuenta los ingresos familiares, el sexo o la salud en la infancia, aunque es pequeña. " +
+      "Haber vivido adversidades en la infancia (maltrato, violencia, falta de hogar) se asoció a peores hábitos, y el deporte no compensó ese efecto. Es un estudio observacional: muestra una asociación, no demuestra que el deporte sea la causa.",
+    resumen_en:
+      "A study followed 2,470 people from a large, nationally representative US sample for more than two decades: those who played sports between ages 12 and 19 had, at ages 33 to 43, a slightly better heart health score (69 vs 66 out of 100), with better habits and better blood pressure, cholesterol or weight values. " +
+      "The advantage held after accounting for family income, sex or childhood health, although it is small. " +
+      "Childhood adversity (maltreatment, violence, homelessness) was linked to worse habits, and sport did not offset that effect. It is an observational study: it shows an association, not proof that sport is the cause.",
+    fuente: "Psychology & Health (estudio longitudinal con datos de Add Health, Mickel et al., Universidad de Denver y Universidad de Utah, diciembre 2026)",
+    url: "https://doi.org/10.1080/08870446.2026.2752357",
+    pregunta: "Entre quienes vivieron adversidades en la infancia, ¿qué efecto tuvo haber hecho deporte en la adolescencia?",
+    pregunta_en: "Among people who experienced childhood adversity, what effect did playing sports as a teenager have?",
+    opciones: ["Les protegió el corazón más que a nadie", "Hizo desaparecer sus malos hábitos", "Empeoró su tensión arterial", "No compensó el efecto de la adversidad"],
+    opciones_en: ["It protected their heart more than anyone's", "It made their bad habits disappear", "It worsened their blood pressure", "It did not offset the effect of adversity"],
+    correcta: 3,
+    explicacion: "El deporte se asoció a mejor salud cardiovascular en general, pero no dio una protección extra a quienes sufrieron adversidades, que siguieron con peores hábitos. Al ser observacional, no prueba causa y efecto.",
+    explicacion_en: "Sport was linked to better heart health overall, but gave no extra protection to those who experienced adversity, who still had worse habits. Being observational, it does not prove cause and effect."
+  },
+  {
     fecha: "2026-12-08",
     area: "Geriatría y caídas",
     area_en: "Geriatrics and falls",
