@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-10",
+    area: "Rehabilitación respiratoria",
+    area_en: "Respiratory rehabilitation",
+    titulo: "El ejercicio mejora las vías aéreas pequeñas en la EPOC, aunque la espirometría no lo vea",
+    titulo_en: "Exercise with COPD improves the small airways, even when spirometry misses it",
+    resumen:
+      "Un estudio sueco con 62 personas con EPOC estable (de leve a grave) probó 12 semanas de ejercicio, tres sesiones por semana: dos en pequeños grupos guiados por fisioterapeutas y una en casa, combinando ejercicio aeróbico y de fuerza adaptado a cada persona. " +
+      "Una prueba que mide la resistencia de las vías aéreas respirando con normalidad (oscilometría de impulso) detectó mejoras claras en las vías respiratorias pequeñas, mientras que la espirometría clásica apenas cambió; además, caminaron de media 28 metros más en 6 minutos y se levantaron 2,5 veces más de la silla en un minuto. " +
+      "Es un estudio sin grupo control (cada participante se compara consigo mismo), así que no demuestra por sí solo que el ejercicio sea la causa.",
+    resumen_en:
+      "A Swedish study of 62 people with stable COPD (mild to severe) tested 12 weeks of exercise, three sessions a week: two small-group sessions led by physiotherapists and one at home, combining aerobic and strength training tailored to each person. " +
+      "A test that measures airway resistance during normal breathing (impulse oscillometry) found clear improvements in the small airways, while standard spirometry barely changed; participants also walked 28 metres further on average in 6 minutes and stood up from a chair 2.5 more times in one minute. " +
+      "The study had no control group (each participant was compared with themselves), so on its own it does not prove that exercise was the cause.",
+    fuente: "Respiratory Research (Cederberg et al., Universidad de Lund y Universidad de Uppsala, Suecia, 2026)",
+    url: "https://doi.org/10.1186/s12931-026-03933-7",
+    pregunta: "¿Qué prueba detectó con más claridad la mejora de las vías respiratorias pequeñas tras el ejercicio?",
+    pregunta_en: "Which test most clearly detected the improvement in the small airways after exercise?",
+    opciones: ["La espirometría clásica", "Una radiografía de tórax", "La oscilometría de impulso", "Un análisis de sangre"],
+    opciones_en: ["Standard spirometry", "A chest X-ray", "Impulse oscillometry", "A blood test"],
+    correcta: 2,
+    explicacion: "La oscilometría de impulso, que mide la resistencia de las vías aéreas respirando con normalidad, mostró mejoras claras; la espirometría apenas cambió. Al no haber grupo control, el resultado debe confirmarse en ensayos aleatorizados.",
+    explicacion_en: "Impulse oscillometry, which measures airway resistance during normal breathing, showed clear improvements, while spirometry barely changed. As there was no control group, the result needs confirming in randomised trials."
+  },
+  {
     fecha: "2026-12-09",
     area: "Ejercicio y prevención",
     area_en: "Exercise and prevention",
