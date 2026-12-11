@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-11",
+    area: "Oncología",
+    area_en: "Oncology",
+    titulo: "Un año de dieta y ejercicio guiado ayuda a controlar el peso tras el cáncer de mama",
+    titulo_en: "A year of diet and supervised exercise helps control weight after breast cancer",
+    resumen:
+      "Un ensayo en 7 hospitales de Cataluña siguió a 644 mujeres que habían terminado el tratamiento de un cáncer de mama no metastásico: la mitad recibió un programa de un año con dieta equilibrada y baja en calorías y ejercicio moderado supervisado, y la otra mitad la atención habitual. " +
+      "Con el programa, el 61,5 % logró controlar su peso (mantenerlo en rango sano o perder al menos un 5 % si tenía sobrepeso), frente al 41,8 % sin él; las mujeres con peso normal no engordaron, mientras que las del grupo control ganaron de media un 2,4 %. " +
+      "Es un análisis secundario de un ensayo aleatorizado sin cegamiento, por lo que confirma una tendencia pero no estaba diseñado específicamente para medir este resultado.",
+    resumen_en:
+      "A trial in 7 hospitals in Catalonia (Spain) followed 644 women who had finished treatment for non-metastatic breast cancer: half took part in a one-year programme with a balanced, lower-calorie diet and supervised moderate exercise, and half received usual care. " +
+      "With the programme, 61.5% managed to control their weight (keeping it in a healthy range, or losing at least 5% if overweight), compared with 41.8% without it; women of normal weight did not gain weight, while those in the control group gained 2.4% on average. " +
+      "It is a secondary analysis of an open-label randomised trial, so it supports a trend but was not specifically designed to measure this outcome.",
+    fuente: "JAMA Network Open (ensayo aleatorizado PREDICOP, análisis post hoc, Bonet, Agudo et al., Institut Català d'Oncologia, diciembre 2026)",
+    url: "https://doi.org/10.1001/jamanetworkopen.2026.47517",
+    pregunta: "¿Qué ocurrió con el peso de las mujeres con peso normal que siguieron el programa de dieta y ejercicio?",
+    pregunta_en: "What happened to the weight of the normal-weight women who followed the diet and exercise programme?",
+    opciones: ["Perdieron más del 10 %", "Se mantuvo estable", "Aumentó un 2,4 %", "Aumentó más que en el grupo control"],
+    opciones_en: ["They lost more than 10%", "It stayed stable", "It rose by 2.4%", "It rose more than in the control group"],
+    correcta: 1,
+    explicacion: "Las mujeres con peso normal del programa mantuvieron su peso (cambio medio del 0 %), mientras que las del grupo control ganaron un 2,4 %. Es un análisis secundario, así que conviene confirmarlo en estudios diseñados para ello.",
+    explicacion_en: "Normal-weight women in the programme kept their weight stable (average change 0%), while those in the control group gained 2.4%. It is a secondary analysis, so it should be confirmed in studies designed for this purpose."
+  },
+  {
     fecha: "2026-12-10",
     area: "Rehabilitación respiratoria",
     area_en: "Respiratory rehabilitation",
