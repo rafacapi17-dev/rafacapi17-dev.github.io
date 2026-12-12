@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-12",
+    area: "Salud de la mujer",
+    area_en: "Women's health",
+    titulo: "Hacer ejercicio en grupo durante el embarazo ayuda a recuperar antes el peso tras el parto",
+    titulo_en: "Group exercise during pregnancy helps women get back to their weight sooner after birth",
+    resumen:
+      "Un ensayo con 350 embarazadas sanas en España comparó la atención habitual con un programa de ejercicio moderado en grupo, tres sesiones de una hora por semana desde el primer trimestre hasta el final del embarazo, al que acudieron de media el 72 % de las sesiones. " +
+      "Ambos grupos ganaron un peso adecuado durante el embarazo, pero las que hicieron ejercicio retuvieron menos kilos tras el parto, tanto en los dos primeros meses como al cabo de 10 y 12 meses. " +
+      "El ejercicio no cambió el tipo de parto, los desgarros ni el tamaño del bebé; el peso se tomó de las historias clínicas y se analizó a unas 290 mujeres.",
+    resumen_en:
+      "A trial with 350 healthy pregnant women in Spain compared usual care with a moderate group exercise programme, three one-hour sessions a week from the first trimester to the end of pregnancy, with an average attendance of 72% of sessions. " +
+      "Both groups gained an appropriate amount of weight during pregnancy, but those who exercised kept fewer kilos after giving birth, both in the first two months and after 10 and 12 months. " +
+      "Exercise did not change the type of delivery, tears or the baby's size; weight was taken from medical records and about 290 women were analysed.",
+    fuente: "Frontiers in Global Women's Health (ensayo aleatorizado, Zhang, Barakat et al., Universidad Politécnica de Madrid, noviembre 2026)",
+    url: "https://doi.org/10.3389/fgwh.2026.1991516",
+    pregunta: "¿Qué consiguieron las embarazadas que siguieron el programa de ejercicio en grupo?",
+    pregunta_en: "What did the pregnant women who followed the group exercise programme achieve?",
+    opciones: ["Retener menos peso tras el parto", "Ganar mucho menos peso en el embarazo", "Tener menos cesáreas", "Tener bebés más pequeños"],
+    opciones_en: ["Keeping less weight after giving birth", "Gaining much less weight during pregnancy", "Having fewer caesarean sections", "Having smaller babies"],
+    correcta: 0,
+    explicacion: "La diferencia apareció después del parto: retuvieron menos peso a los 1, 2, 10 y 12 meses. Durante el embarazo ambos grupos ganaron un peso similar y adecuado, y no hubo diferencias en el tipo de parto ni en el tamaño del bebé.",
+    explicacion_en: "The difference appeared after birth: they retained less weight at 1, 2, 10 and 12 months. During pregnancy both groups gained a similar, appropriate amount of weight, and there were no differences in type of delivery or baby size."
+  },
+  {
     fecha: "2026-12-11",
     area: "Oncología",
     area_en: "Oncology",
