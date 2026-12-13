@@ -9,6 +9,30 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-13",
+    area: "Metabólica y obesidad",
+    area_en: "Metabolism and obesity",
+    titulo: "Hacer pesas mientras tomas fármacos para adelgazar ayuda a no perder músculo ni fuerza",
+    titulo_en: "Lifting weights while on weight-loss drugs helps you keep muscle and strength",
+    resumen:
+      "Un ensayo en Australia con 120 adultos de 50 a 70 años con obesidad o sobrepeso tratados durante 40 semanas con tirzepatida, un fármaco de la familia de los análogos de GLP-1, comparó el fármaco solo con el fármaco más tres sesiones semanales de pesas supervisadas. " +
+      "Ambos grupos perdieron unos 22 kilos, pero los que entrenaron perdieron alrededor de un 25 % menos de masa magra y ganaron en torno a un 10 % de fuerza, mientras que los que no entrenaron la perdieron en una proporción parecida. " +
+      "La farmacéutica regaló el fármaco, aunque no participó en el diseño ni en el análisis; quedan por estudiar el papel de la dieta rica en proteínas y qué ocurre al dejar el tratamiento.",
+    resumen_en:
+      "A trial in Australia with 120 adults aged 50 to 70 with obesity or overweight, treated for 40 weeks with tirzepatide, a drug from the GLP-1 family, compared the drug alone with the drug plus three supervised weight-training sessions a week. " +
+      "Both groups lost about 22 kilos, but those who trained lost around 25% less lean mass and gained roughly 10% in strength, while those who did not train lost a similar amount of strength. " +
+      "The manufacturer donated the drug but had no role in the design or analysis; the role of a high-protein diet and what happens after stopping treatment still need study.",
+    fuente: "Nature Medicine (ensayo aleatorizado T-REx, Green et al., University of Western Australia, noviembre 2026)",
+    url: "https://www.nature.com/articles/s41591-026-04752-5",
+    pregunta: "¿Qué cambió en quienes añadieron pesas al fármaco para adelgazar?",
+    pregunta_en: "What changed in those who added weight training to the weight-loss drug?",
+    opciones: ["Perdieron muchos más kilos", "Necesitaron menos dosis del fármaco", "Conservaron más músculo y ganaron fuerza", "Tuvieron menos efectos digestivos"],
+    opciones_en: ["They lost many more kilos", "They needed a lower dose of the drug", "They kept more muscle and gained strength", "They had fewer digestive side effects"],
+    correcta: 2,
+    explicacion: "Los kilos perdidos fueron casi iguales en ambos grupos; la diferencia estuvo en que el entrenamiento redujo la pérdida de masa magra y mejoró la fuerza. Los efectos digestivos fueron similares en los dos grupos.",
+    explicacion_en: "Weight loss was almost the same in both groups; the difference was that training reduced lean mass loss and improved strength. Digestive side effects were similar in both groups."
+  },
+  {
     fecha: "2026-12-12",
     area: "Salud de la mujer",
     area_en: "Women's health",
