@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-14",
+    area: "Rehabilitación cardiaca",
+    area_en: "Cardiac rehabilitation",
+    titulo: "Yoga como rehabilitación cardiaca: más calidad de vida en la insuficiencia cardiaca",
+    titulo_en: "Yoga as cardiac rehab: better quality of life for people with heart failure",
+    resumen: "Un gran ensayo en 16 hospitales de la India con casi 3.500 personas con insuficiencia cardiaca comparó la atención habitual reforzada con un programa de rehabilitación basado en yoga: educación, apoyo para cambiar hábitos y 20 sesiones supervisadas en tres meses, presenciales, por vídeo y en casa. Quienes hicieron yoga mejoraron su calidad de vida y caminaron unos 25 metros más en la prueba de 6 minutos, y la mejora se mantuvo hasta los dos años. Sin embargo, no redujo de forma significativa muertes, ingresos ni ictus, y no se sabe cuánto del beneficio se debe al yoga en sí y cuánto al mayor contacto con el equipo sanitario; los resultados se presentaron en un congreso y aún no están publicados en revista.",
+    resumen_en: "A large trial in 16 hospitals in India with almost 3,500 people with heart failure compared enhanced usual care with a yoga-based rehabilitation programme: education, support to change habits and 20 supervised sessions over three months, in person, by video and at home. Those who did yoga improved their quality of life and walked about 25 metres more in the 6-minute walk test, and the improvement lasted up to two years. However, it did not significantly reduce deaths, hospital admissions or strokes, and it is unclear how much of the benefit comes from yoga itself and how much from more contact with the care team; the results were presented at a conference and are not yet published in a journal.",
+    fuente: "Ensayo aleatorizado YOGA-CaRe HF (Chandrasekaran, Prabhakaran et al., Centre for Chronic Disease Control, Nueva Delhi), presentado en AHA Scientific Sessions, noviembre 2026; crónica en TCTMD",
+    url: "https://tctmd.com/news/yoga-care-qol-and-functional-gains-seen-hfref-patients",
+    pregunta: "¿Qué consiguió el programa de yoga en personas con insuficiencia cardiaca?",
+    pregunta_en: "What did the yoga programme achieve in people with heart failure?",
+    opciones: ["Redujo a la mitad las muertes","Curó la insuficiencia cardiaca","Permitió dejar la medicación","Mejoró su calidad de vida y lo que caminaban"],
+    opciones_en: ["It halved deaths","It cured heart failure","It allowed people to stop their medication","It improved their quality of life and how far they walked"],
+    correcta: 3,
+    explicacion: "El yoga mejoró la calidad de vida y la distancia caminada en 6 minutos, pero no redujo de forma significativa muertes, ingresos ni ictus. Parte del beneficio podría venir del mayor contacto con el equipo sanitario.",
+    explicacion_en: "Yoga improved quality of life and 6-minute walking distance, but did not significantly reduce deaths, hospital admissions or strokes. Part of the benefit could come from more contact with the care team."
+  },
+  {
     fecha: "2026-12-13",
     area: "Metabólica y obesidad",
     area_en: "Metabolism and obesity",
