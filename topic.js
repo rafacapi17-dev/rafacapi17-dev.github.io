@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-15",
+    area: "Salud digital",
+    area_en: "Digital health",
+    titulo: "Lo que cuenta tu pulsera: más pasos y menos horas sentado, menos enfermedades",
+    titulo_en: "What your wristband reveals: more steps and less sitting, fewer diseases",
+    resumen: "Un estudio con datos de pulseras Fitbit de unos 50.000 adultos de EE. UU. (programa All of Us), cruzados con sus historias clínicas, encontró que quienes daban más pasos tenían menos riesgo de obesidad, apnea del sueño y otros problemas, y quienes pasaban más tiempo sentados, más riesgo de obesidad, hígado graso o hipertensión. El beneficio de los pasos dejaba de crecer hacia los 9.000-10.000 diarios para el corazón y los 11.000-12.000 para enfermedades neurológicas. Es un estudio observacional: muestra asociaciones, no prueba causa-efecto, y los participantes no representan a toda la población.",
+    resumen_en: "A study using Fitbit data from about 50,000 US adults (All of Us programme), linked to their medical records, found that people who took more steps had a lower risk of obesity, sleep apnoea and other problems, while those who spent more time sitting had a higher risk of obesity, fatty liver or high blood pressure. The benefit of steps levelled off at around 9,000-10,000 a day for the heart and 11,000-12,000 for neurological conditions. It is an observational study: it shows associations, does not prove cause and effect, and participants do not represent the whole population.",
+    fuente: "npj Digital Public Health (Nargesi, Maddah et al., Broad Institute y otros centros de EE. UU., estudio de cohorte con datos del programa All of Us, diciembre 2026)",
+    url: "https://doi.org/10.1038/s44482-026-00053-3",
+    pregunta: "¿Hacia cuántos pasos diarios dejaba de aumentar el beneficio para el corazón?",
+    pregunta_en: "At around how many daily steps did the heart benefit stop increasing?",
+    opciones: ["Unos 3.000","Unos 9.000-10.000","Unos 20.000","No había ningún límite"],
+    opciones_en: ["About 3,000","About 9,000-10,000","About 20,000","There was no limit"],
+    correcta: 1,
+    explicacion: "Para las enfermedades cardiovasculares, la asociación protectora de los pasos se estabilizaba hacia los 9.000-10.000 diarios. Al ser un estudio observacional, indica asociación, no causa-efecto.",
+    explicacion_en: "For cardiovascular disease, the protective association of steps levelled off at around 9,000-10,000 a day. As an observational study, it shows association, not cause and effect."
+  },
+  {
     fecha: "2026-12-14",
     area: "Rehabilitación cardiaca",
     area_en: "Cardiac rehabilitation",
