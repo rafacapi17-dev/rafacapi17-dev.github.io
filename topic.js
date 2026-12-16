@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-16",
+    area: "Neurorrehabilitación",
+    area_en: "Neurorehabilitation",
+    titulo: "Pequeños premios y ánimo de las enfermeras motivan a rehabilitar el brazo tras un ictus",
+    titulo_en: "Small rewards and nurses' encouragement motivate arm rehab after a stroke",
+    resumen: "Un ensayo en un hospital de rehabilitación de Shanghái con 81 personas ingresadas tras un ictus añadió durante dos semanas pequeños premios materiales y elogios de las enfermeras a la práctica extra con el brazo afectado. Frente a los cuidados habituales, quienes recibían premios (fijos o ligados a la dificultad de la tarea) estaban más motivados y participaban más en la rehabilitación, y la diferencia seguía a las cuatro semanas. En cambio, la recuperación del movimiento del brazo no fue claramente mejor; es un estudio pequeño, de un solo centro y con seguimiento corto, así que es preliminar.",
+    resumen_en: "A trial in a rehabilitation hospital in Shanghai with 81 inpatients after a stroke added small tangible rewards and praise from nurses to extra practice with the affected arm for two weeks. Compared with usual care, those who received rewards (fixed or linked to task difficulty) were more motivated and took part more in rehabilitation, and the difference was still there at four weeks. However, recovery of arm movement was not clearly better; it is a small, single-centre study with short follow-up, so it is preliminary.",
+    fuente: "Journal of Multidisciplinary Healthcare (Xia, Zhou, Li et al., ensayo aleatorizado de tres brazos, Shanghái, noviembre 2026)",
+    url: "https://doi.org/10.2147/JMDH.S655418",
+    pregunta: "¿Qué mejoraron claramente los premios y el ánimo de las enfermeras tras el ictus?",
+    pregunta_en: "What did the rewards and nurses' encouragement clearly improve after stroke?",
+    opciones: ["La fuerza de la pierna","El riesgo de otro ictus","La motivación y la participación en la rehabilitación","La recuperación completa del brazo"],
+    opciones_en: ["Leg strength","The risk of another stroke","Motivation and participation in rehabilitation","Full recovery of the arm"],
+    correcta: 2,
+    explicacion: "Los pacientes con premios estaban más motivados y participaban más, pero la mejora del movimiento del brazo no fue claramente superior. Es un ensayo pequeño y de un solo hospital, así que hay que confirmarlo.",
+    explicacion_en: "Patients who received rewards were more motivated and took part more, but arm movement did not improve clearly more. It is a small single-hospital trial, so it needs confirming."
+  },
+  {
     fecha: "2026-12-15",
     area: "Salud digital",
     area_en: "Digital health",
