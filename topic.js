@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-17",
+    area: "Enfermería y cuidados",
+    area_en: "Nursing and care",
+    titulo: "Realidad virtual o ejercicios de respiración durante la diálisis mejoran la calidad de vida",
+    titulo_en: "Virtual reality or breathing exercises during dialysis improve quality of life",
+    resumen: "Un ensayo en cinco centros de hemodiálisis de Turquía con 138 pacientes probó, durante las sesiones de diálisis y a lo largo de tres semanas, gafas de realidad virtual o ejercicios de respiración guiados, frente a los cuidados habituales. Los dos grupos que hicieron algo mejoraron su calidad de vida física y psicológica, y el de realidad virtual destacó en varios aspectos y tuvo menos sequedad de boca, dolor en el pecho e irritabilidad la primera semana. Es un estudio corto, sin seguimiento a largo plazo y registrado después de hacerse, así que conviene confirmarlo.",
+    resumen_en: "A trial in five haemodialysis centres in Turkey with 138 patients tested virtual reality headsets or guided breathing exercises during dialysis sessions for three weeks, compared with usual care. Both active groups improved their physical and psychological quality of life, and the virtual reality group stood out in several areas and had less dry mouth, chest pain and irritability in the first week. It is a short study with no long-term follow-up and was registered after it was carried out, so it needs confirming.",
+    fuente: "Nursing & Health Sciences (Bulut, Erol, Ustundag, Universidad de Trakya y Hospital de Kırklareli, Turquía, ensayo aleatorizado de tres brazos, diciembre 2026)",
+    url: "https://doi.org/10.1111/nhs.70461",
+    pregunta: "¿Qué se ofreció a los pacientes durante las sesiones de diálisis en este ensayo?",
+    pregunta_en: "What were patients offered during their dialysis sessions in this trial?",
+    opciones: ["Realidad virtual o ejercicios de respiración","Pedalear en bicicleta estática","Un nuevo fármaco para el picor","Música en directo"],
+    opciones_en: ["Virtual reality or breathing exercises","Pedalling on a stationary bike","A new drug for itching","Live music"],
+    correcta: 0,
+    explicacion: "Se compararon gafas de realidad virtual y ejercicios de respiración con los cuidados habituales; ambos mejoraron la calidad de vida y la realidad virtual alivió algunos síntomas. El estudio duró solo tres semanas, así que hacen falta más pruebas.",
+    explicacion_en: "Virtual reality headsets and breathing exercises were compared with usual care; both improved quality of life and virtual reality eased some symptoms. The study lasted only three weeks, so more evidence is needed."
+  },
+  {
     fecha: "2026-12-16",
     area: "Neurorrehabilitación",
     area_en: "Neurorehabilitation",
