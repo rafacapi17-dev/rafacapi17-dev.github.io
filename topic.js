@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-18",
+    area: "Salud mental",
+    area_en: "Mental health",
+    titulo: "Hacer ejercicio por la tarde-noche no estropea el sueño y puede hacerlo algo más continuo",
+    titulo_en: "Exercising in the evening does not ruin your sleep and may make it slightly more continuous",
+    resumen: "Una revisión que reunió 22 estudios con adultos sanos analizó qué pasa con el sueño la misma noche tras una sesión de ejercicio por la tarde-noche. El sueño fue algo más eficiente y con menos fases de sueño muy ligero, sin cambios en las horas dormidas, en lo que se tarda en dormirse ni en cómo se percibe la calidad del sueño. Son efectos de una sola sesión en personas sanas y varían según la edad, el peso, el tipo e intensidad del ejercicio y el tiempo que pasa hasta acostarse, así que no se pueden aplicar sin más a quien tiene insomnio.",
+    resumen_en: "A review pooling 22 studies in healthy adults looked at what happens to sleep the same night after a single evening exercise session. Sleep was slightly more efficient, with less time in very light sleep, and there were no changes in hours slept, time taken to fall asleep or perceived sleep quality. These are effects of one session in healthy people, and they varied with age, body weight, type and intensity of exercise and the time left before bed, so they cannot simply be applied to people with insomnia.",
+    fuente: "Behavioral Sleep Medicine (Jiao, Bao, Li et al., Universidad Normal de Huaibei, China, revisión sistemática y metaanálisis de 22 estudios, diciembre 2026)",
+    url: "https://doi.org/10.1080/15402002.2026.2775485",
+    pregunta: "Según esta revisión, ¿qué le pasa al sueño de adultos sanos la noche en que hacen ejercicio por la tarde-noche?",
+    pregunta_en: "According to this review, what happens to healthy adults' sleep on the night they exercise in the evening?",
+    opciones: ["Tardan mucho más en dormirse","Duermen dos horas más","Se despiertan más veces por la noche","Es algo más eficiente y no empeora"],
+    opciones_en: ["They take much longer to fall asleep","They sleep two hours longer","They wake up more often during the night","It is slightly more efficient and does not get worse"],
+    correcta: 3,
+    explicacion: "La eficiencia del sueño mejoró un poco y no empeoraron ni la duración ni el tiempo en dormirse ni la calidad percibida. Ojo: se estudió una sola sesión en personas sanas, no en personas con insomnio.",
+    explicacion_en: "Sleep efficiency improved slightly and duration, time to fall asleep and perceived quality did not get worse. Note: only a single session in healthy people was studied, not people with insomnia."
+  },
+  {
     fecha: "2026-12-17",
     area: "Enfermería y cuidados",
     area_en: "Nursing and care",
