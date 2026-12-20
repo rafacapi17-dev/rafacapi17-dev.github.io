@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-20",
+    area: "Deporte y lesiones",
+    area_en: "Sports and injuries",
+    titulo: "Lesiones de isquiotibiales en el fútbol: ningún ejercicio preventivo ha probado ser el mejor",
+    titulo_en: "Hamstring injuries in football: no preventive exercise has proven to be the best",
+    resumen: "Un equipo chino juntó 17 ensayos que probaban programas de ejercicio para que los futbolistas no se lesionen la musculatura de la parte de atrás del muslo, como el ejercicio nórdico o el calentamiento FIFA 11+. Casi todos tendían a reducir las lesiones frente al entrenamiento habitual, pero ninguna diferencia fue lo bastante segura como para decir que funcionan o que uno sea mejor que otro. Los autores piden ensayos más grandes que comparen los programas directamente; no significa que haya que dejar de hacerlos.",
+    resumen_en: "A Chinese team pooled 17 trials testing exercise programmes to stop footballers injuring the muscles at the back of the thigh, such as the Nordic hamstring exercise or the FIFA 11+ warm-up. Almost all tended to reduce injuries compared with usual training, but none of the differences was certain enough to say they work or that one beats another. The authors call for larger head-to-head trials; it does not mean players should stop doing them.",
+    fuente: "Physical Therapy in Sport (Shen, Wang, Liu, Wei, Shenyang Sport University, China, revisión sistemática y metaanálisis en red bayesiano de 17 ensayos, diciembre 2026)",
+    url: "https://doi.org/10.1016/j.ptsp.2026.102029",
+    pregunta: "¿Qué concluye esta revisión sobre los programas de ejercicio para prevenir lesiones de isquiotibiales en futbolistas?",
+    pregunta_en: "What does this review conclude about exercise programmes to prevent hamstring injuries in footballers?",
+    opciones: ["El ejercicio nórdico elimina casi todas las lesiones","Ninguno ha demostrado con seguridad prevenirlas ni ser mejor que otro","El FIFA 11+ aumenta el riesgo de lesión","Estirar antes del partido es lo único que funciona"],
+    opciones_en: ["The Nordic exercise prevents almost all injuries","None has been shown with certainty to prevent them or to beat another","FIFA 11+ increases injury risk","Stretching before the match is the only thing that works"],
+    correcta: 1,
+    explicacion: "La mayoría de programas apuntaban a menos lesiones, pero la incertidumbre era tan grande que no se puede afirmar un efecto claro ni un ganador. Faltan ensayos más grandes que los comparen cara a cara.",
+    explicacion_en: "Most programmes pointed towards fewer injuries, but uncertainty was so large that no clear effect or winner can be claimed. Larger head-to-head trials are needed."
+  },
+  {
     fecha: "2026-12-18",
     area: "Salud mental",
     area_en: "Mental health",
