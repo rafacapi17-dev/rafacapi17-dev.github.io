@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-21",
+    area: "Pediatría",
+    area_en: "Paediatrics",
+    titulo: "Saltar en minitrampolín mejora el equilibrio y la coordinación de niños y adolescentes",
+    titulo_en: "Bouncing on a mini-trampoline improves balance and coordination in children and teens",
+    resumen: "Un equipo de la Universidad Huanghai de Qingdao (China) reunió ensayos que probaban ejercicios de rebote, como saltar en minitrampolín, en niños y adolescentes. Quienes los hicieron mejoraron el equilibrio, y los niños con trastornos del neurodesarrollo (como autismo o problemas de coordinación) ganaron además capacidad de salto y coordinación. Los propios autores hablan de una mejora asociada: los efectos son muy grandes y suelen venir de ensayos pequeños, así que conviene tomarlos con cautela.",
+    resumen_en: "A team from Qingdao Huanghai University (China) pooled trials testing rebound exercise, such as bouncing on a mini-trampoline, in children and teenagers. Those who did it improved their balance, and children with neurodevelopmental disorders (such as autism or coordination problems) also gained jumping ability and coordination. The authors themselves speak of an associated improvement: the effects are very large and tend to come from small trials, so they should be read with caution.",
+    fuente: "Preventive Medicine Reports (Zhu, Zhao, Sun, Qingdao Huanghai University, China, metaanálisis de ensayos aleatorizados, diciembre 2026)",
+    url: "https://doi.org/10.1016/j.pmedr.2026.103765",
+    pregunta: "Según este metaanálisis, ¿en qué niños se vio la mejora más clara de salto y coordinación con el ejercicio en trampolín?",
+    pregunta_en: "According to this meta-analysis, in which children was the clearest improvement in jumping and coordination seen with trampoline exercise?",
+    opciones: ["En niños deportistas de competición","En bebés menores de un año","En niños con trastornos del neurodesarrollo","En ningún grupo: no mejoró nada"],
+    opciones_en: ["In competitive young athletes","In babies under one year old","In children with neurodevelopmental disorders","In no group: nothing improved"],
+    correcta: 2,
+    explicacion: "Los niños con trastornos del neurodesarrollo mejoraron salto, coordinación y equilibrio; en los niños sanos se vio sobre todo mejor equilibrio. Son efectos grandes procedentes de ensayos probablemente pequeños, así que hacen falta estudios mayores.",
+    explicacion_en: "Children with neurodevelopmental disorders improved jumping, coordination and balance; in healthy children the main gain was better balance. These are large effects from probably small trials, so bigger studies are needed."
+  },
+  {
     fecha: "2026-12-20",
     area: "Deporte y lesiones",
     area_en: "Sports and injuries",
