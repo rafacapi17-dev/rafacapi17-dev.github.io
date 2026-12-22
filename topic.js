@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-22",
+    area: "Salud de la mujer",
+    area_en: "Women's health",
+    titulo: "Seis semanas entrenando el suelo pélvico fortalecen a futbolistas profesionales",
+    titulo_en: "Six weeks of pelvic floor training strengthen professional women footballers",
+    resumen: "Un equipo de la Universidad Pablo de Olavide (Sevilla) probó con 20 futbolistas profesionales de la liga española, sin hijos, un programa supervisado de 6 semanas para entrenar el suelo pélvico (4 sesiones de 30 minutos a la semana), frente a no hacerlo. Las que entrenaron mejoraron mucho la fuerza y la función de esa musculatura y ganaron confianza para controlarla, sin efectos adversos. Es un estudio piloto con muy pocas jugadoras, así que hay que confirmarlo en ensayos más grandes.",
+    resumen_en: "A team from Pablo de Olavide University (Seville, Spain) tested a supervised 6-week pelvic floor training programme (four 30-minute sessions a week) in 20 professional players from the Spanish league who had never given birth, compared with no training. Those who trained greatly improved the strength and function of these muscles and gained confidence in controlling them, with no adverse effects. It is a pilot study with very few players, so it needs confirming in larger trials.",
+    fuente: "Journal of Strength and Conditioning Research (Sebastian-Rico, Ortega-Becerra et al., Universidad Pablo de Olavide, Sevilla, ensayo piloto aleatorizado, noviembre 2026)",
+    url: "https://doi.org/10.1519/JSC.0000000000005729",
+    pregunta: "¿Qué mejoró en las futbolistas que hicieron el entrenamiento del suelo pélvico?",
+    pregunta_en: "What improved in the footballers who did the pelvic floor training?",
+    opciones: ["La velocidad en el sprint","La altura del salto","Nada: igual que no entrenar","La fuerza del suelo pélvico y la confianza para controlarlo"],
+    opciones_en: ["Their sprint speed","Their jump height","Nothing: the same as not training","Pelvic floor strength and confidence in controlling it"],
+    correcta: 3,
+    explicacion: "Las jugadoras que entrenaron ganaron fuerza y función en el suelo pélvico y más confianza para controlarlo. Es un piloto con solo 20 futbolistas, así que el resultado es prometedor pero preliminar.",
+    explicacion_en: "The players who trained gained pelvic floor strength and function and more confidence in controlling it. It is a pilot with only 20 footballers, so the result is promising but preliminary."
+  },
+  {
     fecha: "2026-12-21",
     area: "Pediatría",
     area_en: "Paediatrics",
