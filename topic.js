@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-23",
+    area: "Geriatría y caídas",
+    area_en: "Geriatrics and falls",
+    titulo: "Perder músculo con la edad se asocia a tener peor forma física aeróbica",
+    titulo_en: "Losing muscle with age is linked to poorer aerobic fitness",
+    resumen: "Un equipo de la Universidad del Deporte de Shanghái reunió 7 estudios con 1.488 adultos y comparó a quienes tienen sarcopenia (pérdida de masa y fuerza muscular) con quienes no la tienen. Las personas con sarcopenia tenían de media una capacidad aeróbica máxima (el oxígeno que el cuerpo puede usar en un esfuerzo máximo) unos 3 ml/kg/min más baja. Son estudios observacionales, muy distintos entre sí y con certeza de la evidencia muy baja, así que muestran una asociación, no que una cosa cause la otra.",
+    resumen_en: "A team from Shanghai University of Sport pooled 7 studies with 1,488 adults and compared people with sarcopenia (loss of muscle mass and strength) with those without it. People with sarcopenia had, on average, a peak aerobic capacity (the oxygen the body can use during maximal effort) about 3 ml/kg/min lower. The studies are observational, quite different from one another and the certainty of evidence is very low, so they show an association, not that one causes the other.",
+    fuente: "Archives of Gerontology and Geriatrics (Cai, Xie et al., Shanghai University of Sport, China, revisión sistemática y metaanálisis de 7 estudios observacionales, diciembre 2026)",
+    url: "https://doi.org/10.1016/j.archger.2026.106520",
+    pregunta: "¿Qué encontró el estudio en las personas con sarcopenia?",
+    pregunta_en: "What did the study find in people with sarcopenia?",
+    opciones: ["Más grasa en el hígado","Menor capacidad aeróbica máxima","Mejor equilibrio que el resto","Más fuerza en las piernas"],
+    opciones_en: ["More liver fat","Lower peak aerobic capacity","Better balance than others","More leg strength"],
+    correcta: 1,
+    explicacion: "Las personas con sarcopenia usaban de media unos 3 ml/kg/min menos de oxígeno en el esfuerzo máximo. Al ser estudios observacionales con evidencia de certeza muy baja, es una asociación y no prueba causa-efecto.",
+    explicacion_en: "People with sarcopenia used on average about 3 ml/kg/min less oxygen at maximal effort. As the studies are observational with very low-certainty evidence, this is an association and does not prove cause and effect."
+  },
+  {
     fecha: "2026-12-22",
     area: "Salud de la mujer",
     area_en: "Women's health",
