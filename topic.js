@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-24",
+    area: "Rehabilitación respiratoria",
+    area_en: "Respiratory rehabilitation",
+    titulo: "Entrenar la respiración al operarse de cáncer de pulmón reduce las complicaciones",
+    titulo_en: "Breathing training around lung cancer surgery cuts complications at three months",
+    resumen: "En un hospital de Qingdao (China), 104 personas que iban a operarse de cáncer de pulmón se repartieron al azar: la mitad recibió la atención habitual y la otra mitad un programa de rehabilitación respiratoria (una clase antes de la cirugía, ejercicios guiados dos veces al día en el hospital y tres meses de ejercicios en casa con llamadas de seguimiento). A los tres meses, el grupo del programa tenía músculos respiratorios más fuertes, caminaba más en 6 minutos y había sufrido menos complicaciones (25% frente a 44%). Es un ensayo de un solo hospital y la capacidad pulmonar, su medida principal, mejoró algo pero sin una diferencia concluyente al ajustar los datos, así que hacen falta estudios más grandes.",
+    resumen_en: "At a hospital in Qingdao (China), 104 people scheduled for lung cancer surgery were randomly split: half received usual care and half a breathing rehabilitation programme (one class before surgery, supervised exercises twice a day in hospital and three months of home exercises with follow-up calls). At three months, the programme group had stronger breathing muscles, walked further in 6 minutes and had fewer complications (25% vs 44%). It is a single-hospital trial and lung capacity, its main outcome, improved somewhat but without a conclusive difference after adjusting the data, so larger studies are needed.",
+    fuente: "Archives of Physical Medicine and Rehabilitation (Wang, Qu, Chen, Sun et al., Qingdao Municipal Hospital, China, ensayo aleatorizado de un centro, diciembre 2026)",
+    url: "https://doi.org/10.1016/j.apmr.2026.11.015",
+    pregunta: "¿Qué ocurrió a los tres meses en quienes siguieron el programa de rehabilitación respiratoria?",
+    pregunta_en: "What happened at three months in those who followed the breathing rehabilitation programme?",
+    opciones: ["Salieron del hospital una semana antes","Necesitaron una cirugía más corta","Tuvieron menos complicaciones","Dejaron de necesitar quimioterapia"],
+    opciones_en: ["They left hospital a week earlier","They needed shorter surgery","They had fewer complications","They no longer needed chemotherapy"],
+    correcta: 2,
+    explicacion: "A los tres meses sufrieron complicaciones el 25% del grupo del programa frente al 44% del grupo con atención habitual; la estancia en el hospital no cambió. Es un solo ensayo de un hospital, así que conviene confirmarlo.",
+    explicacion_en: "At three months, 25% of the programme group had complications versus 44% with usual care; hospital stay did not change. It is a single trial at one hospital, so it needs confirming."
+  },
+  {
     fecha: "2026-12-23",
     area: "Geriatría y caídas",
     area_en: "Geriatrics and falls",
