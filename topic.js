@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-25",
+    area: "Metabólica y obesidad",
+    area_en: "Metabolism and obesity",
+    titulo: "Pausas de un minuto para moverse: más personas con diabetes tipo 2 alcanzan sus objetivos",
+    titulo_en: "One-minute movement breaks: more people with type 2 diabetes reach their health targets",
+    resumen: "En Canadá, 69 adultos con diabetes tipo 2 y poco activos usaron durante 12 semanas una app que les recordaba hacer cuatro pausas de un minuto al día: unos con sentadillas y ejercicios de escalón intensos y otros con estiramientos suaves. Al final, en ambos grupos más personas tenían el azúcar (HbA1c) y la tensión arterial dentro de los objetivos, sin diferencias entre la versión intensa y la suave, y el colesterol no cambió. Es un análisis secundario sin un grupo que no hiciera pausas, así que no demuestra que el efecto se deba solo a ellas.",
+    resumen_en: "In Canada, 69 inactive adults with type 2 diabetes used an app for 12 weeks that reminded them to take four one-minute movement breaks a day: some did vigorous squats and step drills, others gentle stretching. By the end, more people in both groups had their blood sugar (HbA1c) and blood pressure within target, with no difference between the vigorous and gentle versions, while cholesterol did not change. It is a secondary analysis with no group that skipped the breaks, so it cannot show the effect is due to the breaks alone.",
+    fuente: "Translational Exercise Biomedicine (Marcotte-Chénard, Little et al., ensayo aleatorizado canadiense, análisis secundario, noviembre 2026)",
+    url: "https://doi.org/10.1515/teb-2026-0036",
+    pregunta: "¿Qué diferencia hubo entre las pausas intensas y las suaves?",
+    pregunta_en: "What difference was there between the vigorous and the gentle breaks?",
+    opciones: ["Ninguna clara: ambos grupos mejoraron parecido","Solo las intensas bajaron el azúcar","Solo las suaves bajaron la tensión","Las intensas bajaron mucho el colesterol"],
+    opciones_en: ["No clear difference: both groups improved similarly","Only vigorous breaks lowered blood sugar","Only gentle breaks lowered blood pressure","Vigorous breaks sharply lowered cholesterol"],
+    correcta: 0,
+    explicacion: "No se detectaron diferencias entre la versión intensa y la suave; en ambas más personas alcanzaron los objetivos de azúcar y tensión. Como no hubo un grupo sin pausas, el resultado es preliminar.",
+    explicacion_en: "No differences were detected between the vigorous and gentle versions; in both, more people reached their blood sugar and blood pressure targets. As there was no group without breaks, the result is preliminary."
+  },
+  {
     fecha: "2026-12-24",
     area: "Rehabilitación respiratoria",
     area_en: "Respiratory rehabilitation",
