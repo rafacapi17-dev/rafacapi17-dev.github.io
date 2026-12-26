@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-26",
+    area: "Neurorrehabilitación",
+    area_en: "Neurorehabilitation",
+    titulo: "Hacer ejercicio no empeora la esclerosis múltiple y se asocia a menos brotes",
+    titulo_en: "Exercise does not worsen multiple sclerosis and is linked to fewer relapses",
+    resumen: "Investigadores de Dinamarca y Alemania reunieron 87 ensayos con 5.022 personas con esclerosis múltiple en los que unas hacían programas de ejercicio y otras no. Tuvieron un brote de la enfermedad cerca del 5% de quienes hacían ejercicio frente a casi el 7% de quienes no, un riesgo un 27% menor. Los programas duraban unas 12 semanas y hubo pocos brotes en total, así que la conclusión firme es que el ejercicio es seguro; que proteja de los brotes aún hay que confirmarlo con estudios más largos.",
+    resumen_en: "Researchers from Denmark and Germany pooled 87 trials with 5,022 people with multiple sclerosis in which some followed exercise programmes and others did not. About 5% of those who exercised had a relapse versus almost 7% of those who did not, a 27% lower risk. Programmes lasted about 12 weeks and there were few relapses overall, so the firm conclusion is that exercise is safe; whether it protects against relapses still needs confirming in longer studies.",
+    fuente: "Journal of Neurology, Neurosurgery & Psychiatry (Krause, Dalgas et al., Universidad de Aarhus y Hospital Universitario de Hamburgo-Eppendorf, revisión sistemática y metaanálisis de 87 ensayos, diciembre 2026)",
+    url: "https://doi.org/10.1136/jnnp-2026-339626",
+    pregunta: "¿Qué pasó con los brotes en las personas con esclerosis múltiple que hacían ejercicio?",
+    pregunta_en: "What happened to relapses in people with multiple sclerosis who exercised?",
+    opciones: ["Tuvieron el doble de brotes","Dejaron de tener brotes por completo","No hubo ninguna diferencia","Tuvieron algo menos de brotes"],
+    opciones_en: ["They had twice as many relapses","They stopped having relapses altogether","There was no difference at all","They had somewhat fewer relapses"],
+    correcta: 3,
+    explicacion: "Sufrieron un brote cerca del 5% de quienes hacían ejercicio frente a casi el 7% de quienes no (un 27% menos de riesgo). Como los programas eran cortos y hubo pocos brotes, el hallazgo debe confirmarse.",
+    explicacion_en: "About 5% of those who exercised had a relapse versus almost 7% of those who did not (27% lower risk). As programmes were short and relapses were few, the finding needs confirming."
+  },
+  {
     fecha: "2026-12-25",
     area: "Metabólica y obesidad",
     area_en: "Metabolism and obesity",
