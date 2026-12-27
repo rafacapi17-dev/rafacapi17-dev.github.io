@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-27",
+    area: "Rehabilitación cardiaca",
+    area_en: "Cardiac rehabilitation",
+    titulo: "Personas en diálisis que hacen rehabilitación cardiaca tras un ingreso viven más",
+    titulo_en: "People on dialysis who do cardiac rehab after a hospital stay live longer",
+    resumen: "Un estudio francés revisó los datos de casi 19.000 personas en diálisis ingresadas por problemas del corazón entre 2009 y 2023. Solo un 6% empezó rehabilitación cardiaca (ejercicio supervisado y educación) en los 3 meses siguientes, y en ellas el riesgo de morir en 5 años fue cerca de un 23% menor y el de nuevos infartos o ictus un 24% menor. Es un estudio observacional con registros nacionales: los que hicieron rehabilitación eran más jóvenes y estaban más sanos, y aunque se ajustó por ello, no prueba causa-efecto.",
+    resumen_en: "A French study reviewed data on almost 19,000 people on dialysis admitted for heart problems between 2009 and 2023. Only 6% started cardiac rehabilitation (supervised exercise and education) within the next 3 months, and in them the risk of dying within 5 years was about 23% lower and the risk of new heart attacks or strokes 24% lower. It is an observational study using national records: those who did rehab were younger and healthier, and although this was adjusted for, it does not prove cause and effect.",
+    fuente: "Clinical Journal of the American Society of Nephrology (Roueff, Flahault et al., Hôpital Européen Georges Pompidou y CHRU de Nancy, Francia, emulación de ensayo con registros nacionales, diciembre 2026)",
+    url: "https://doi.org/10.2215/CJN.0000001293",
+    pregunta: "¿Cuántas de las personas en diálisis empezaron rehabilitación cardiaca tras su ingreso?",
+    pregunta_en: "How many of the people on dialysis started cardiac rehab after their hospital stay?",
+    opciones: ["Casi todas","Muy pocas, alrededor del 6%","Más o menos la mitad","Ninguna, estaba prohibida"],
+    opciones_en: ["Almost all of them","Very few, about 6%","Roughly half","None, it was not allowed"],
+    correcta: 1,
+    explicacion: "Solo un 6% empezó rehabilitación cardiaca en los 3 meses siguientes, aunque se asoció a vivir más. Al ser un estudio observacional, no demuestra por sí solo que la rehabilitación sea la causa.",
+    explicacion_en: "Only 6% started cardiac rehab within 3 months, even though it was linked to living longer. Because the study is observational, it does not prove on its own that rehab is the cause."
+  },
+  {
     fecha: "2026-12-26",
     area: "Neurorrehabilitación",
     area_en: "Neurorehabilitation",
