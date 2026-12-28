@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-28",
+    area: "Oncología",
+    area_en: "Oncology",
+    titulo: "Hacer pesas durante la quimioterapia del linfoma ayuda a mantener la fuerza de las piernas",
+    titulo_en: "Lifting weights during lymphoma chemotherapy helps keep the legs strong",
+    resumen: "Un hospital de Copenhague repartió al azar a 42 personas con linfoma que empezaban quimioterapia: unas hicieron entrenamiento de fuerza supervisado en grupo tres veces por semana durante 16 semanas y otras siguieron la atención habitual. El ejercicio no aumentó la masa muscular de brazos y piernas, pero sí la fuerza para estirar la rodilla y el número de veces que se levantaban de una silla en 30 segundos (unas 3 más). Es un ensayo pequeño de un solo centro, así que los resultados deben confirmarse en estudios más grandes.",
+    resumen_en: "A Copenhagen hospital randomly assigned 42 people with lymphoma starting chemotherapy to either supervised group strength training three times a week for 16 weeks or usual care. Exercise did not increase arm and leg muscle mass, but it did improve knee-straightening strength and the number of times people could stand up from a chair in 30 seconds (about 3 more). It is a small single-centre trial, so the results need to be confirmed in larger studies.",
+    fuente: "Supportive Care in Cancer (Grønset, Jarden, Hutchings et al., Rigshospitalet, Copenhague, ensayo aleatorizado STAY STRONG, diciembre 2026)",
+    url: "https://doi.org/10.1007/s00520-026-11559-0",
+    pregunta: "¿Qué mejoró en quienes hicieron pesas durante la quimioterapia?",
+    pregunta_en: "What improved in people who lifted weights during chemotherapy?",
+    opciones: ["La masa muscular de brazos y piernas","Nada, todo siguió igual","La fuerza de las piernas y levantarse de la silla","Solo el peso corporal"],
+    opciones_en: ["Arm and leg muscle mass","Nothing, everything stayed the same","Leg strength and standing up from a chair","Only body weight"],
+    correcta: 2,
+    explicacion: "La masa muscular no cambió más que con la atención habitual, pero sí mejoraron la fuerza de la rodilla y la prueba de levantarse de la silla. Es un ensayo pequeño, de 42 personas, que conviene confirmar.",
+    explicacion_en: "Muscle mass did not change more than with usual care, but knee strength and the chair-stand test did improve. It is a small trial of 42 people that needs confirming."
+  },
+  {
     fecha: "2026-12-27",
     area: "Rehabilitación cardiaca",
     area_en: "Cardiac rehabilitation",
