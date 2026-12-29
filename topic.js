@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-29",
+    area: "Salud digital",
+    area_en: "Digital health",
+    titulo: "Tu pulsera de pasos podría avisar de la artrosis de rodilla meses antes del diagnóstico",
+    titulo_en: "Your step tracker could flag knee osteoarthritis months before diagnosis",
+    resumen: "La Cleveland Clinic cruzó los datos de pulseras y relojes de actividad de 3.394 personas con sus historias clínicas. Entre quienes acabaron diagnosticados de artrosis de rodilla, el 41,6% había bajado al menos 1.000 pasos diarios, frente al 30,2% del resto, y esa caída se asoció a un 70% más de probabilidad de tener artrosis; la diferencia ya se veía unos tres meses antes del diagnóstico. Es un estudio observacional: los pasos por sí solos no sirven para diagnosticar, pero podrían ayudar a detectar el problema antes.",
+    resumen_en: "Cleveland Clinic linked activity-tracker data from 3,394 people to their medical records. Among those later diagnosed with knee osteoarthritis, 41.6% had dropped at least 1,000 daily steps, compared with 30.2% of everyone else, and that drop was associated with 70% higher odds of having osteoarthritis; the difference was already visible about three months before diagnosis. It is an observational study: step counts alone cannot diagnose the condition, but they could help spot it earlier.",
+    fuente: "Arthritis Care & Research (Cleveland Clinic, estudio observacional con datos de wearables e historias clínicas, diciembre 2026)",
+    url: "https://newsroom.clevelandclinic.org/2026/12/17/cleveland-clinic-study-finds-decline-in-daily-steps-may-signal-knee-osteoarthritis-months-before-clinical-diagnosis",
+    pregunta: "¿Qué señal se asoció a la artrosis de rodilla meses antes del diagnóstico?",
+    pregunta_en: "Which signal was linked to knee osteoarthritis months before diagnosis?",
+    opciones: ["Una caída de al menos 1.000 pasos al día","Un aumento de la frecuencia cardiaca en reposo","Dormir más de 9 horas cada noche","Ganar peso de forma brusca"],
+    opciones_en: ["A drop of at least 1,000 steps a day","A rise in resting heart rate","Sleeping more than 9 hours a night","Sudden weight gain"],
+    correcta: 0,
+    explicacion: "Bajar al menos 1.000 pasos diarios fue más frecuente en quienes luego tuvieron artrosis y ya se notaba unos tres meses antes. Al ser un estudio observacional, es una pista útil, no una prueba diagnóstica.",
+    explicacion_en: "Dropping at least 1,000 daily steps was more common in people later diagnosed with osteoarthritis and was visible about three months earlier. Since this is an observational study, it is a useful clue, not a diagnostic test."
+  },
+  {
     fecha: "2026-12-28",
     area: "Oncología",
     area_en: "Oncology",
