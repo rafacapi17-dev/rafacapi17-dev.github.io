@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-30",
+    area: "Ejercicio y prevención",
+    area_en: "Exercise and prevention",
+    titulo: "Animar a moverse por carta y teléfono no bastó para evitar infartos en mujeres mayores",
+    titulo_en: "Encouraging exercise by mail and phone was not enough to prevent heart attacks in older women",
+    resumen: "Un gran ensayo en Estados Unidos con 49.331 mujeres de casi 80 años de media comparó un programa a distancia (boletines, llamadas automáticas y guías de ejercicio para casa) con no recibir nada, y las siguió unos 9 años. Las participantes se movieron solo un poco más (alrededor de un 4%, según ellas mismas) y no tuvieron menos infartos, ictus ni muertes cardiovasculares, aunque sí algo menos de caídas. Los autores creen que el empujón fue demasiado suave: no significa que el ejercicio no sirva, sino que hacen falta programas más intensos y personalizados.",
+    resumen_en: "A large US trial with 49,331 women averaging almost 80 years old compared a remote programme (newsletters, automated calls and home exercise guides) with no programme, following them for about 9 years. Participants moved only slightly more (around 4%, by their own report) and had no fewer heart attacks, strokes or cardiovascular deaths, although they had somewhat fewer falls. The authors think the nudge was too gentle: it does not mean exercise is useless, but that more intensive, personalised programmes are needed.",
+    fuente: "JAMA Cardiology (ensayo WHISH, Stanford, UC San Diego y Fred Hutch, diciembre 2026)",
+    url: "https://www.eurekalert.org/news-releases/1156374",
+    pregunta: "¿Por qué creen los autores que el programa no redujo los infartos?",
+    pregunta_en: "Why do the authors think the programme did not reduce heart attacks?",
+    opciones: ["Porque el ejercicio no protege el corazón","Porque las mujeres eran demasiado jóvenes","Porque el aumento de actividad fue muy pequeño","Porque el estudio duró solo un mes"],
+    opciones_en: ["Because exercise does not protect the heart","Because the women were too young","Because the increase in activity was very small","Because the study lasted only one month"],
+    correcta: 2,
+    explicacion: "Las participantes solo aumentaron su actividad en torno a un 4%, y medida con cuestionarios. Los autores creen que un programa tan ligero no basta y que harían falta intervenciones más intensas y personalizadas; no es una prueba de que el ejercicio no sirva.",
+    explicacion_en: "Participants increased their activity by only about 4%, measured by questionnaires. The authors think such a light programme is not enough and that more intensive, personalised interventions are needed; it is not proof that exercise does not work."
+  },
+  {
     fecha: "2026-12-29",
     area: "Salud digital",
     area_en: "Digital health",
