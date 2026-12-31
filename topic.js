@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2026-12-31",
+    area: "Pediatría",
+    area_en: "Paediatrics",
+    titulo: "La voz de mamá y las nanas ayudan a los bebés prematuros a estar más tranquilos",
+    titulo_en: "Mum's voice and lullabies help premature babies stay calmer in intensive care",
+    resumen: "En una unidad de cuidados intensivos neonatales de Turquía, 90 bebés prematuros escucharon cada día, durante cinco días, una grabación de la voz de su madre, una nana o nada. Los dos grupos que escucharon sonidos mostraron menos signos de estrés y un sueño mejor organizado, y al quinto día tenían algo más de oxígeno en sangre; el pulso y la respiración no cambiaron. Es un ensayo pequeño de un solo hospital, pero apunta a una medida barata y sencilla que merece estudiarse más.",
+    resumen_en: "In a neonatal intensive care unit in Turkey, 90 premature babies listened each day, for five days, to a recording of their mother's voice, a lullaby or nothing. Both groups that heard sounds showed fewer signs of stress and better-organised sleep, and by day five had slightly higher blood oxygen; heart rate and breathing did not change. It is a small, single-hospital trial, but it points to a cheap and simple measure that deserves more study.",
+    fuente: "Nigerian Journal of Clinical Practice (Eryuruk, Bayat, Basdas, Turquía, ensayo aleatorizado de tres grupos, diciembre 2026)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/43244998/",
+    pregunta: "¿Qué NO cambió en los bebés que escucharon la voz de su madre o una nana?",
+    pregunta_en: "What did NOT change in babies who heard their mother's voice or a lullaby?",
+    opciones: ["Las señales de estrés","La organización del sueño","El oxígeno en sangre al quinto día","El pulso y la respiración"],
+    opciones_en: ["Signs of stress","Sleep organisation","Blood oxygen on day five","Heart rate and breathing"],
+    correcta: 3,
+    explicacion: "El pulso y la frecuencia respiratoria fueron similares en todos los grupos; mejoraron el estrés, el sueño y, al quinto día, el oxígeno. Al ser un estudio pequeño de un solo hospital, hacen falta más ensayos para confirmarlo.",
+    explicacion_en: "Heart rate and breathing rate were similar in all groups; stress, sleep and, by day five, oxygen improved. As it is a small, single-hospital study, more trials are needed to confirm it."
+  },
+  {
     fecha: "2026-12-30",
     area: "Ejercicio y prevención",
     area_en: "Exercise and prevention",
