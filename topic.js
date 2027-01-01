@@ -9,6 +9,24 @@
    ===================================================================== */
 window.TOPIC_DIA = [
   {
+    fecha: "2027-01-01",
+    area: "Enfermería y cuidados",
+    area_en: "Nursing and care",
+    titulo: "Ver la UCI con gafas de realidad virtual antes de operarse del corazón ayuda a dormir mejor",
+    titulo_en: "Touring the ICU in virtual reality before heart surgery helps patients sleep better",
+    resumen: "En un hospital de Wenzhou (China), 194 adultos que iban a operarse del corazón recibieron la visita preoperatoria habitual o, además, una conversación guiada por enfermeras para expresar sus miedos y un recorrido por la UCI con gafas de realidad virtual. Tras pasar de la UCI a planta, el grupo de la intervención decía dormir mejor, tenía algo menos de ansiedad y puntuaba algo más en una prueba breve de memoria y atención. Es un ensayo aleatorizado de un solo hospital, con medidas sobre todo autoinformadas y seguimiento de solo 48 horas, así que hacen falta estudios más amplios.",
+    resumen_en: "At a hospital in Wenzhou (China), 194 adults due to have heart surgery received either the usual pre-operative visit or, in addition, a nurse-guided conversation to voice their fears plus a virtual reality tour of the ICU. After moving from the ICU to the ward, the intervention group reported sleeping better, had slightly less anxiety and scored slightly higher on a brief memory and attention test. It is a single-hospital randomised trial, with mostly self-reported measures and only 48 hours of follow-up, so larger studies are needed.",
+    fuente: "Journal of Medical Internet Research (Yan, Li, Cai, Chen et al., First Affiliated Hospital of Wenzhou Medical University, China, ensayo aleatorizado de un centro, diciembre 2026)",
+    url: "https://pubmed.ncbi.nlm.nih.gov/43258126/",
+    pregunta: "¿Qué añadieron las enfermeras a la visita habitual antes de la operación de corazón?",
+    pregunta_en: "What did nurses add to the usual visit before heart surgery?",
+    opciones: ["Un somnífero suave la noche anterior","Una charla para expresar miedos y un recorrido virtual por la UCI","Música relajante durante la estancia en la UCI","Un vídeo informativo sobre la cirugía"],
+    opciones_en: ["A mild sleeping pill the night before","A talk to voice fears and a virtual tour of the ICU","Relaxing music during the ICU stay","An information video about the surgery"],
+    correcta: 1,
+    explicacion: "La intervención combinaba una conversación guiada por enfermeras para compartir preocupaciones y un recorrido por la UCI con gafas de realidad virtual; quienes la recibieron dijeron dormir mejor. Es un solo hospital y un seguimiento muy corto, así que debe confirmarse.",
+    explicacion_en: "The intervention combined a nurse-guided conversation to share worries with a virtual reality tour of the ICU; those who received it reported sleeping better. It was a single hospital with very short follow-up, so it needs confirming."
+  },
+  {
     fecha: "2026-12-31",
     area: "Pediatría",
     area_en: "Paediatrics",
